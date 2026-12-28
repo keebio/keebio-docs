@@ -10,6 +10,7 @@ module.exports = {
         'quefrency-lm-build-guide',
         'sinc-lm-build-guide',
         'nyquist-lm-build-guide',
+        'bdn9-lm-build-guide',
         'demod-lm-build-guide',
         'foldkb-rev2-build-guide',
         'breeze-rev1.4-build-guide',
